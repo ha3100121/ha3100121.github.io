@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亲亲云_企业云服务与数据托管_亲亲云安全混合云方案</title>
+<meta name="description" content="亲亲云提供企业云服务器、对象存储、数据备份与私有云部署，覆盖上云迁移、安全防护与7×24运维支持，助力中小企业稳定高效用云。">
+<meta name="keywords" content="亲亲云,云服务器,企业云服务,数据托管,私有云部署,云存储,混合云">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="preconnect" href="https://picsum.photos">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亲亲云",
+  "url": "https://www.qinqinyun.example",
+  "description": "亲亲云是一家面向中小企业的云服务品牌，提供云服务器、对象存储、数据备份与私有云部署服务。",
+  "foundingDate": "2016-05-18",
+  "areaServed": "中国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-820-9527",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#14405f;
+  --brand-soft:#e6f0f7;
+  --accent:#17a398;
+  --accent-soft:#e3f5f3;
+  --ink:#1c2833;
+  --ink-soft:#4b5c6b;
+  --line:#d8e2ea;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,64,95,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;}
+.nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.nav ul a{color:var(--ink-soft);font-size:.95rem;font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;}
+.nav ul a:hover,.nav ul a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand-dark);}
+@media (max-width:820px){
+  .burger{display:block;}
+  .nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.4rem 1rem 1rem;
+  }
+  .nav ul.open{display:flex;}
+  .nav ul li{border-bottom:1px solid var(--line);}
+  .nav ul li:last-child{border-bottom:none;}
+  .nav ul a{display:block;padding:.85rem 0;}
+}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 55%,#1c7f82);
+  color:#fff;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 45%);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px;}
+.hero p.lead{font-size:1.05rem;color:#dbeaf5;margin:0 0 1.6rem;max-width:34rem;}
+.pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .9rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:1px;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#08201e;box-shadow:0 8px 20px rgba(23,163,152,.35);}
+.btn-primary:hover{background:#1bbfb2;}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(4,24,38,.42);border:1px solid rgba(255,255,255,.22);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#8ff0e6;}
+.hero-stats div span{font-size:.85rem;color:#c9deee;}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .hero-figure{order:-1;}
+}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,1.95rem);color:var(--brand-dark);margin:0 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd5e6;}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;}
+.card h3{margin:.1rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark);}
+.card p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem;}
+.card .tag{font-size:.75rem;background:var(--accent-soft);color:#0d6b63;padding:.12rem .55rem;border-radius:999px;align-self:flex-start;margin-top:auto;font-weight:700;}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-3{grid-template-columns:1fr;}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 220px;padding:.6rem .95rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:.8rem;}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center;}
+
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.plan:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.plan h3{margin:0;font-size:1.08rem;color:var(--brand-dark);}
+.plan .price{font-size:1.5rem;font-weight:800;color:var(--brand);}
+.plan .price small{font-size:.8rem;font-weight:600;color:var(--ink-soft);}
+.plan ul{margin:.2rem 0 .6rem;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem;}
+.plan .plan-meta{font-size:.78rem;color:#7c8b98;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:auto;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.split h2{font-size:clamp(1.4rem,2.4vw,1.85rem);color:var(--brand-dark);margin:0 0 .8rem;}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem;}
+.checklist li{position:relative;padding-left:1.8rem;color:var(--ink-soft);font-size:.95rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--accent-soft);color:#0d6b63;font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:1.4rem;}}
+
+/* timeline/news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.35rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:start;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{border-color:#bcd5e6;box-shadow:var(--shadow);}
+.news-date{font-weight:800;color:var(--brand);font-size:.85rem;white-space:nowrap;}
+.news-item h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-dark);}
+.news-item p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.news-actions{display:flex;flex-direction:column;gap:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;white-space:nowrap;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:#ffeef0;border-color:#f0a1ad;color:#c0354a;}
+.mini-btn.saved{background:var(--accent-soft);border-color:#8dd6cf;color:#0d6b63;}
+@media (max-width:720px){
+  .news-item{grid-template-columns:1fr;}
+  .news-actions{flex-direction:row;flex-wrap:wrap;}
+}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto;display:grid;gap:.75rem;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;}
+.faq summary{cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.15rem;font-weight:800;transition:transform .2s ease;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.4rem,2.6vw,1.85rem);}
+.cta p{color:#cfe2f0;margin:0 auto 1.4rem;max-width:38rem;}
+
+/* footer */
+footer.site{background:#122a3c;color:#b9cddd;padding:2.6rem 0 1.4rem;margin-top:3rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem;margin-bottom:1.8rem;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-grid a{color:#b9cddd;}
+.foot-grid a:hover{color:#8ff0e6;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba7bb;}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#123a54;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,95,139,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(10,26,38,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand-dark);}
+.modal-box p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1.1rem;}
+.modal-box .field{display:grid;gap:.45rem;margin-bottom:.9rem;}
+.modal-box label{font-size:.85rem;color:var(--ink-soft);font-weight:600;}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;}
+.modal-actions .btn{padding:.55rem 1.15rem;font-size:.9rem;}
+.btn-line{background:#fff;border-color:var(--line);color:var(--ink-soft);}
+.btn-line:hover{background:var(--bg);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo" aria-label="亲亲云品牌标志"><span class="dot">云</span>亲亲云</div>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navList">☰</button>
+    <ul id="navList">
+      <li><a href="#services">核心服务</a></li>
+      <li><a href="#plans">云资源配置</a></li>
+      <li><a href="#security">安全与合规</a></li>
+      <li><a href="#news">云上动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="pill">企业云服务 · 数据托管 · 私有云部署</span>
+        <h1 id="heroTitle">亲亲云：让中小企业上云更省心</h1>
+        <p class="lead">亲亲云专注云服务器、对象存储与数据备份服务，提供弹性伸缩的混合云架构、可视化运维面板与7×24小时技术支持，帮助团队用更低的成本获得稳定的云端运行环境。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#plans">查看云资源配置</a>
+          <a class="btn btn-ghost" href="#contact">提交上云需求</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>服务企业客户</span></div>
+          <div><strong>99.97%</strong><span>年度可用性</span></div>
+          <div><strong>15 分钟</strong><span>平均响应时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/qinqinyunhero/960/720" alt="亲亲云数据中心机房内部服务器机柜与蓝色指示灯" loading="eager" width="960" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svcTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Services</span>
+        <h2 id="svcTitle">亲亲云核心服务能力</h2>
+        <p>从计算、存储到网络与安全，亲亲云以统一的控制台串联企业上云全流程，让每一项云资源都可按需开通、按量计费。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">算</div>
+          <h3>弹性云服务器</h3>
+          <p>计算型、通用型与内存型实例灵活组合，支持分钟级创建与在线升降配，适配官网、ERP、小程序后台等常见业务负载。</p>
+          <span class="tag">计算</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">存</div>
+          <h3>对象与块存储</h3>
+          <p>多副本冗余的数据托管能力，图片、视频、备份归档统一入口，支持生命周期策略自动转移冷数据，降低长期保存成本。</p>
+          <span class="tag">存储</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">备</div>
+          <h3>数据备份与容灾</h3>
+          <p>定时快照、跨可用区复制与一键回滚相结合，误删误改可在窗口期内恢复，为财务、订单等关键数据建立第二道防线。</p>
+          <span class="tag">容灾</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">私</div>
+          <h3>私有云与混合云部署</h3>
+          <p>将本地机房与亲亲云公有云资源打通，形成统一网络平面，核心数据留在本地，弹性业务上云承载，兼顾管控与扩展性。</p>
+          <span class="tag">架构</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>云安全防护</h3>
+          <p>主机防护、Web 应用防火墙与漏洞扫描组合上线，实时拦截异常登录与恶意扫描，形成从边缘到主机的分层防护链路。</p>
+          <span class="tag">安全</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">运</div>
+          <h3>托管运维服务</h3>
+          <p>提供系统巡检、补丁更新与故障定位的托管运维，工程师按约定时限响应，让没有专职运维的团队也能安心运行系统。</p>
+          <span class="tag">运维</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Resource Plans</span>
+        <h2 id="planTitle">按场景选择亲亲云资源配置</h2>
+        <p>以下配置面向不同业务阶段整理，可按名称筛选或直接搜索关键字，找到与团队规模匹配的云资源配置方案。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="planSearch" placeholder="搜索配置名称，例如：网站、数据库、备份" aria-label="搜索云资源配置">
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="配置类别筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="web">网站业务</button>
+        <button class="chip" data-cat="data">数据托管</button>
+        <button class="chip" data-cat="private">私有云</button>
+      </div>
+      <p class="hint" id="planHint">当前显示 6 项配置</p>
+      <div class="grid-3" id="planGrid">
+        <article class="plan" data-cat="web">
+          <h3>轻量建站型</h3>
+          <div class="price">¥89<small> /月起</small></div>
+          <ul><li>2 核 4G 弹性云服务器</li><li>50G 系统盘 + 100G 数据盘</li><li>3M 带宽，含基础防护</li></ul>
+          <div class="plan-meta">适合企业官网与产品展示站</div>
+        </article>
+        <article class="plan" data-cat="web">
+          <h3>业务应用型</h3>
+          <div class="price">¥199<small> /月起</small></div>
+          <ul><li>4 核 8G 通用型实例</li><li>200G 高性能云盘</li><li>5M 带宽，支持快速升降配</li></ul>
+          <div class="plan-meta">适合小程序后台与订单系统</div>
+        </article>
+        <article class="plan" data-cat="data">
+          <h3>数据备份型</h3>
+          <div class="price">¥129<small> /月起</small></div>
+          <ul><li>2T 对象存储空间</li><li>每日自动快照，保留 30 天</li><li>跨可用区副本冗余</li></ul>
+          <div class="plan-meta">适合图片素材与归档资料托管</div>
+        </article>
+        <article class="plan" data-cat="data">
+          <h3>数据库托管型</h3>
+          <div class="price">¥369<small> /月起</small></div>
+          <ul><li>4 核 16G 内存型实例</li><li>主备高可用，自动故障切换</li><li>备份按小时粒度可回滚</li></ul>
+          <div class="plan-meta">适合财务与会员数据集中管理</div>
+        </article>
+        <article class="plan" data-cat="private">
+          <h3>混合云接入型</h3>
+          <div class="price">¥680<small> /月起</small></div>
+          <ul><li>专线互联隧道与统一网络平面</li><li>本地机房与云端资源统一编排</li><li>支持分权管理与操作审计</li></ul>
+          <div class="plan-meta">适合多分支机构的成长型企业</div>
+        </article>
+        <article class="plan" data-cat="private">
+          <h3>私有化交付型</h3>
+          <div class="price">¥1200<small> /月起</small></div>
+          <ul><li>亲亲云平台本地化部署</li><li>定制安全策略与堡垒机接入</li><li>专属运维工程师远程支持</li></ul>
+          <div class="plan-meta">适合对数据留存有严格要求的企业</div>
+        </article>
+      </div>
+      <p class="empty" id="planEmpty">没有检索到对应的云资源配置，请更换关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <section id="security" aria-labelledby="secTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://picsum.photos/seed/qinqinyunsec/900/720" alt="亲亲云安全运维中心大屏展示流量监控与告警信息" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="kicker">Security &amp; Compliance</span>
+        <h2 id="secTitle">亲亲云的安全底座与合规实践</h2>
+        <p>云上的稳定，来自可预期、可验证的防护机制。亲亲云把安全能力前置到架构设计阶段，让企业在上云过程中少走弯路。</p>
+        <ul class="checklist">
+          <li>账号与资源分权管理，操作留痕可追溯，敏感动作二次确认。</li>
+          <li>传输链路全程加密，静态数据加密存储，密钥由客户自主管理。</li>
+          <li>多项等保与合规要求对齐，提供安全基线检查与整改建议清单。</li>
+          <li>每日自动巡检与异常流量识别，事件分级告警直达值班工程师。</li>
+          <li>灾备演练按季度组织，验证数据备份与容灾切换的真实可用性。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cloud Updates</span>
+        <h2 id="newsTitle">亲亲云上的动态与运维观察</h2>
+        <p>分享亲亲云在云服务、数据托管与运维实践中的经验与更新，每一条都可点赞或收藏，方便后续查阅。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="news-date">2026-12-18</div>
+          <div>
+            <h3>亲亲云发布新一代对象存储节点，冷数据归档成本下降约 35%</h3>
+            <p>面向图片、音视频素材的长期保存场景，新节点引入分层存储与自动生命周期策略，客户无需人工搬运即可完成热冷数据迁移。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like" data-like="27">赞 27</button>
+            <button class="mini-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-12-09</div>
+          <div>
+            <h3>混合云专线接入指南：三步打通本地机房与亲亲云网络</h3>
+            <p>从带宽规划、路由设计到访问控制策略落地，亲亲云工程师整理了一份适合中小企业照着做的混合云接入清单，减少试错成本。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like" data-like="19">赞 19</button>
+            <button class="mini-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-26</div>
+          <div>
+            <h3>一次误删除事件的复盘：数据备份如何真正做到可恢复</h3>
+            <p>某电商团队在促销期间误删订单库表，亲亲云通过小时级快照与跨区副本在四十分钟内完成回滚。复盘指出，备份的价值在于被验证。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like" data-like="34">赞 34</button>
+            <button class="mini-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-14</div>
+          <div>
+            <h3>亲亲云控制台新增资源用量预测，帮助团队提前规划扩容</h3>
+            <p>基于近 90 天的计算与存储用量曲线，控制台会给出未来一个月的资源趋势提示，便于企业在业务高峰前完成实例升降配。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like" data-like="15">赞 15</button>
+            <button class="mini-btn save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于亲亲云的常见问题</h2>
+        <p>整理了企业在选型亲亲云时最常提出的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>亲亲云适合什么样的企业使用？</summary>
+          <p>亲亲云主要服务中小企业与成长型团队，尤其是没有专职运维人员、又希望获得稳定云端环境的企业。无论是企业官网、业务系统还是数据备份，都可以从轻量配置起步，再随业务增长逐步扩容。</p>
+        </details>
+        <details>
+          <summary>从传统服务器迁移到亲亲云，需要多久？</summary>
+          <p>常见业务系统的迁移通常在数个工作日内完成。亲亲云提供迁移评估、环境对齐、数据同步与切换验证四个环节，迁移期间原有系统可继续对外服务，切换窗口建议安排在业务低峰时段。</p>
+        </details>
+        <details>
+          <summary>数据放在亲亲云上，安全性如何保障？</summary>
+          <p>数据在传输与存储环节均采用加密方式处理，资源访问遵循最小权限原则并保留操作日志。客户还可自主配置备份策略与跨可用区副本，关键数据实现多份留存，降低单点故障风险。</p>
+        </details>
+        <details>
+          <summary>支持按实际用量计费吗？</summary>
+          <p>支持。亲亲云提供包年包月与按量计费两种方式，包年包月适合负载稳定的长期业务，按量计费适合测试环境与短期活动。控制台可随时查看用量明细，便于核算成本。</p>
+        </details>
+        <details>
+          <summary>遇到故障如何联系亲亲云？</summary>
+          <p>客户可通过控制台工单、服务热线与专属技术支持通道反馈问题。故障事件按级别分级响应，一般问题承诺在约定时间内给出初步处理方案，重大事件启动应急流程并同步进展。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">和亲亲云一起规划你的上云路径</h2>
+        <p>留下业务场景与资源需求，亲亲云解决方案工程师会在一个工作日内给出配置建议与成本估算，帮助你选择更合适的云服务组合。</p>
+        <div class="btn-row" style="justify-content:center;">
+          <button class="btn btn-primary" id="openModal" type="button">提交上云需求</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>亲亲云</h3>
+        <p>亲亲云致力于为企业提供稳定、透明、可扩展的云服务，涵盖云服务器、对象存储、数据备份与私有云部署等场景，用扎实的技术支撑企业日常业务运行。</p>
+      </div>
+      <div>
+        <h3>云服务</h3>
+        <ul>
+          <li><a href="#services">弹性云服务器</a></li>
+          <li><a href="#services">对象与块存储</a></li>
+          <li><a href="#services">数据备份与容灾</a></li>
+          <li><a href="#services">混合云部署</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#plans">云资源配置</a></li>
+          <li><a href="#security">安全与合规</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">云上动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>服务热线：400-820-9527</li>
+          <li>商务邮箱：hello@qinqinyun.example</li>
+          <li>技术支持：7×24 小时在线</li>
+          <li>办公地址：上海市浦东新区云创路 88 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亲亲云 版权所有</span>
+      <span>亲亲云 · 企业云服务与数据托管</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提交上云需求</h3>
+    <p>请填写基本信息，亲亲云的方案工程师会尽快与你联系。</p>
+    <div class="field">
+      <label for="mName">联系人</label>
+      <input id="mName" type="text" placeholder="请输入您的称呼">
+    </div>
+    <div class="field">
+      <label for="mPhone">联系电话</label>
+      <input id="mPhone" type="tel" placeholder="请输入手机号或座机">
+    </div>
+    <div class="field">
+      <label for="mNote">需求描述</label>
+      <textarea id="mNote" rows="3" placeholder="例如：需要 4 核 8G 云服务器与数据备份"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="closeModal" type="button">稍后再说</button>
+      <button class="btn btn-primary" id="sendModal" type="button">立即提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+  burger.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 配置搜索与类别筛选 */
+  var search = document.getElementById('planSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var plans = Array.prototype.slice.call(document.querySelectorAll('#planGrid .plan'));
+  var hint = document.getElementById('planHint');
+  var empty = document.getElementById('planEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var count = 0;
+    plans.forEach(function(p){
+      var catOk = currentCat === 'all' || p.dataset.cat === currentCat;
+      var textOk = !q || p.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      p.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    hint.textContent = '当前显示 ' + count + ' 项配置';
+    empty.style.display = count === 0 ? 'block' : 'none';
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#newsList .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '赞 ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '赞 ' + (base + 1);
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('#newsList .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 需求弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var sendModal = document.getElementById('sendModal');
+  function toggleModal(open){
+    modal.classList.toggle('open', open);
+    if(open){ document.getElementById('mName').focus(); }
+  }
+  openModal.addEventListener('click', function(){ toggleModal(true); });
+  closeModal.addEventListener('click', function(){ toggleModal(false); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) toggleModal(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) toggleModal(false); });
+  sendModal.addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var phone = document.getElementById('mPhone').value.trim();
+    if(!name || !phone){
+      showToast('请填写联系人姓名与联系电话');
+      return;
+    }
+    toggleModal(false);
+    document.getElementById('mName').value = '';
+    document.getElementById('mPhone').value = '';
+    document.getElementById('mNote').value = '';
+    showToast('需求已提交，亲亲云将尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
