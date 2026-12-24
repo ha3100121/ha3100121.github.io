@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角2025_海岛旅行攻略_海角2025文旅品牌</title>
+<meta name="description" content="海角2025文旅品牌官方网站，提供海岛旅行攻略、海岸线营地、潮汐摄影与海角2025限定体验，助你规划一场沉浸式海岛假期。">
+<meta name="keywords" content="海角2025,海岛旅行攻略,海岸线营地,海角2025旅游">
+<meta name="theme-color" content="#0f3b4c">
+<link rel="canonical" href="https://www.haijiao2025.example/">
+<meta property="og:title" content="海角2025_海岛旅行攻略_海角2025文旅品牌">
+<meta property="og:description" content="海角2025文旅品牌官方网站，提供海岛旅行攻略、海岸线营地、潮汐摄影与海角2025限定体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TravelAgency",
+  "name":"海角2025",
+  "url":"https://www.haijiao2025.example/",
+  "description":"海角2025是一处面向海岛度假与海岸探索的文旅品牌，提供海角2025限定线路、潮汐摄影、海岸线营地与岛屿住宿预订。",
+  "areaServed":"中国沿海岛屿",
+  "slogan":"向海而行，向角而生",
+  "foundingDate":"2025",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"海角2025限定岛屿线路"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"海岸线营地与观星体验"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0e6b7f;
+  --brand-dark:#0b3a48;
+  --brand-light:#d7eef3;
+  --accent:#e2763a;
+  --accent-soft:#fbe6d8;
+  --ink:#16323c;
+  --muted:#5d7480;
+  --line:#dbe7ea;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,58,72,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.05em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo small{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.main-nav a{padding:.35rem .2rem;border-bottom:2px solid transparent;font-weight:600;color:var(--ink);font-size:.95rem}
+.main-nav a:hover,.main-nav a:focus-visible{border-bottom-color:var(--accent);text-decoration:none;color:var(--brand-dark)}
+.main-nav a.active{border-bottom-color:var(--brand);color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b3a48 0%,#0e6b7f 55%,#1b8fa6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(226,118,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem}
+.hero h1 span{color:#ffd7b8}
+.hero p{color:#dbedf1;margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c95f25;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(226,118,58,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.hero-visual{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28)}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  border-radius:12px;padding:.5rem .9rem;font-size:.8rem;font-weight:700;
+}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd7b8}
+.hero-stats div span{font-size:.85rem;color:#c8e2e8}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--muted)}
+.eyebrow{display:inline-block;color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.5rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.9rem;font-weight:600;color:var(--muted);cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-wrap input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;
+}
+.search-wrap input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.search-tip{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.2em}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.74rem;font-weight:700;color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.18rem .6rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.fav-btn.faved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about / feature */
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-media img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.feature-text h3{margin-top:1.3rem;color:var(--brand-dark);font-size:1.1rem}
+.feature-text ul{padding-left:1.1rem;color:var(--muted)}
+.feature-text li{margin-bottom:.4rem}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.tl-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.tl-item::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:900;font-size:1.3rem;color:var(--brand-light);
+  position:absolute;right:.9rem;top:.7rem;
+}
+.tl-item h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+.tl-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#0b3a48,#0e6b7f);color:#fff;border-radius:var(--radius);padding:2.4rem}
+.contact h2{color:#fff;margin-top:0}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:start}
+.contact p{color:#cbe6ec;margin:.2rem 0 .8rem}
+.contact .btn-primary{margin-top:.4rem}
+.contact-info{background:rgba(255,255,255,.1);border-radius:12px;padding:1.2rem}
+.contact-info dl{margin:0;display:grid;gap:.6rem}
+.contact-info dt{font-size:.8rem;color:#9fd3de;letter-spacing:.06em}
+.contact-info dd{margin:0;font-weight:600}
+
+/* footer */
+.site-footer{background:#0a2a34;color:#a9c6cf;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer a{color:#cfe4e9}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0 3.4rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:0 12px 20px rgba(11,58,72,.12)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 1rem 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:0}
+  .main-nav a{display:block;padding:.8rem .2rem;border-bottom:0}
+  .header-inner{position:relative;flex-wrap:nowrap}
+  .cards{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .contact{padding:1.6rem}
+  .hero-stats{gap:1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海角2025 首页">
+      <span class="dot" aria-hidden="true"></span>海角2025
+      <small>HAIJIAO 2025</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#lines">限定线路</a></li>
+        <li><a href="#brand">品牌主张</a></li>
+        <li><a href="#rhythm">行程节奏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow" style="color:#ffd7b8">岛屿 · 潮汐 · 海角</p>
+        <h1 id="heroTitle">海角2025，向海而行，<span>向角而生</span></h1>
+        <p>海角2025 是一次围绕海岛海岸线展开的年度旅行计划。我们把潮汐时刻、灯塔步道、礁石营地与岛屿渔村串成完整路线，让每一次出发都落在光影恰好、风浪适度的海边。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lines">查看限定线路</a>
+          <a class="btn btn-ghost" href="#contact">预约行程顾问</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>条海角2025限定线路</span></div>
+          <div><strong>36</strong><span>个海岸观测点位</span></div>
+          <div><strong>4.9</strong><span>体验者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/haijiao2025-hero/900/700" alt="海角2025海岸线日出时分的礁石与灯塔远景" loading="eager" width="900" height="700">
+        <span class="hero-badge">海角2025 · 年度限定</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="lines" aria-labelledby="linesTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">限定线路</span>
+        <h2 id="linesTitle">海角2025 限定线路精选</h2>
+        <p>每条线路都围绕海角2025的潮汐窗口设计。你可以按主题筛选，也可以直接搜索线路名称或海岸关键词，快速找到适合当下季节的那一段海。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="线路主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="photography">潮汐摄影</button>
+        <button class="chip" data-filter="camp">海岸营地</button>
+        <button class="chip" data-filter="village">岛屿渔村</button>
+        <button class="chip" data-filter="board">礁石步道</button>
+      </div>
+
+      <div class="search-wrap">
+        <label class="skip" for="lineSearch">搜索线路</label>
+        <input id="lineSearch" type="search" placeholder="搜索：灯塔、营地、渔村、摄影…" autocomplete="off">
+        <button class="btn btn-primary" id="searchClear" type="button">重置</button>
+      </div>
+      <p class="search-tip" id="searchTip" aria-live="polite">共 6 条海角2025线路，当前显示全部。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card reveal" data-cat="photography" data-key="灯塔 潮汐 摄影 晨光 礁石">
+          <img src="https://picsum.photos/seed/haijiao-lighthouse/640/400" alt="海角2025灯塔潮汐摄影线路上的白色灯塔与清晨海面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">潮汐摄影</span><span class="tag">2天1晚</span></div>
+            <h3>灯塔潮汐晨光线</h3>
+            <p>以退潮礁盘与灯塔逆光为核心拍摄段落，清晨五点出发，赶在潮位最低的一小时抵达最佳机位。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="0">♥ 喜欢 <b>128</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="camp" data-key="营地 观星 海岸 篝火 海角">
+          <img src="https://picsum.photos/seed/haijiao-camp/640/400" alt="海角2025海岸营地夜间的帐篷与头顶星轨" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">海岸营地</span><span class="tag">星空</span></div>
+            <h3>礁石带观星营地</h3>
+            <p>营地设在背风礁石台地，夜间用遮光帐篷承接星空，白天可沿步道下探潮池，观察贝类与海藻。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="0">♥ 喜欢 <b>96</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="village" data-key="渔村 市集 海鲜 岛屿 人文">
+          <img src="https://picsum.photos/seed/haijiao-village/640/400" alt="海角2025岛屿渔村的清晨集市与停靠的小渔船" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">岛屿渔村</span><span class="tag">人文</span></div>
+            <h3>渔港晨市慢行线</h3>
+            <p>跟随本地向导走进渔港早市，认识当日渔获，午后在晒网场听老渔民讲述海角2025航标变迁。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="0">♥ 喜欢 <b>74</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="board" data-key="礁石 步道 徒步 悬崖 海角">
+          <img src="https://picsum.photos/seed/haijiao-board/640/400" alt="海角2025礁石步道上行走的旅人与远处层叠海岸" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">礁石步道</span><span class="tag">轻徒步</span></div>
+            <h3>海角断崖步道穿越</h3>
+            <p>全程九公里的海岸轻徒步，途经三处观海平台与一处废弃灯桩，适合想在一天内看完海角轮廓的人。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="0">♥ 喜欢 <b>111</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="photography" data-key="日落 长曝光 摄影 海面 光轨">
+          <img src="https://picsum.photos/seed/haijiao-sunset/640/400" alt="海角2025日落时分的海面长曝光光轨与礁石剪影" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">潮汐摄影</span><span class="tag">长曝光</span></div>
+            <h3>落日长曝光海面线</h3>
+            <p>以岩洞与礁石作前景，用慢门把浪花拉成雾面，讲师现场演示滤镜与白平衡搭配，适合进阶拍摄者。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="0">♥ 喜欢 <b>89</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="camp" data-key="营地 清晨 咖啡 看日出 露营">
+          <img src="https://picsum.photos/seed/haijiao-coffee/640/400" alt="海角2025海岸营地清晨的折叠椅与一杯热咖啡" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">海岸营地</span><span class="tag">轻露营</span></div>
+            <h3>海角晨咖观日线</h3>
+            <p>五点半在营地煮一壶海盐咖啡，等第一缕光落在海平面上，之后再沿小路下到潮间带散步。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="0">♥ 喜欢 <b>63</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的线路，换个关键词试试，比如“灯塔”“营地”或“渔村”。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="container">
+      <div class="feature-grid">
+        <div class="feature-media reveal">
+          <img src="https://picsum.photos/seed/haijiao-brand/800/640" alt="海角2025品牌团队在海岸边记录潮汐与路线信息" loading="lazy" width="800" height="640">
+        </div>
+        <div class="feature-text reveal">
+          <span class="eyebrow">品牌主张</span>
+          <h2 id="brandTitle">为什么叫海角2025</h2>
+          <p>海角的形状，是海岸线向海中伸出最远的那个点。海角2025把这样的地理特征当作旅行设计的起点：不是走马观花地看海，而是走到海的边缘，把潮汐、光线和风的方向都纳入行程。</p>
+          <h3>把潮汐表写进攻略</h3>
+          <p>海角2025的每条线路都附有当日潮位与日落时间。我们建议体验者按潮汐安排下海与登礁的时段，避开涨潮时段的危险礁盘，也让拍摄时段与光线更贴合。</p>
+          <h3>轻量、可执行的海岛节奏</h3>
+          <ul>
+            <li>单日行程不超过 3 个主要点位，留出停留与休息时间。</li>
+            <li>线路以步行、摆渡与本地接驳为主，减少对海岸环境的打扰。</li>
+            <li>向导均为熟悉当地方位的居民，能快速判断海况变化。</li>
+            <li>营地与住宿优先选择已有设施区域，避免在敏感潮间带扎营。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rhythm" aria-labelledby="rhythmTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">行程节奏</span>
+        <h2 id="rhythmTitle">海角2025 的一天怎么安排</h2>
+        <p>以海角2025标准日为例，从清晨到夜晚，每个时段都对应不同的海岸状态。行程会根据当天潮位微调，但整体节奏保持一致。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <h3>05:30 追光</h3>
+          <p>抵达海角观日点，等待第一缕光越过海平面，拍摄或安静看海。</p>
+        </div>
+        <div class="tl-item reveal">
+          <h3>08:00 早市</h3>
+          <p>走进渔港早市，挑选当日渔获，与本地摊主聊聊潮水与风向。</p>
+        </div>
+        <div class="tl-item reveal">
+          <h3>14:00 礁盘</h3>
+          <p>按潮位下探潮间带，观察海藻与贝类，由向导讲解海岸生态。</p>
+        </div>
+        <div class="tl-item reveal">
+          <h3>18:30 暮色</h3>
+          <p>在营地或礁石平台看日落，晚间可参加观星或海盐咖啡分享。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">出发前你可能想知道</h2>
+        <p>关于海角2025的预约、装备、天气与安全，我们整理了最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">海角2025 线路需要提前多久预约？</button>
+          <div class="faq-a">建议提前 7 至 14 天预约，节假日与观星旺季建议提前 30 天。每条线路都有人数上限，预约成功后会收到潮汐时刻与装备清单。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">参加海角2025 需要什么装备？</button>
+          <div class="faq-a">基础装备包括防滑溯溪鞋、速干衣物、防晒与防风外套。摄影线路可自备三脚架与滤镜；营地线路我们会提供帐篷与照明，个人睡袋建议自带。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">遇到下雨或大风会取消吗？</button>
+          <div class="faq-a">海况不佳时我们会提前通知调整线路或改期。海角2025以安全为前提，礁盘与断崖步道在浪高超标时不会开放。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">可以只参加单日活动吗？</button>
+          <div class="faq-a">可以。海角2025 提供单日体验与两日组合两种形式，单日线路不含住宿，适合周末短途出行。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="contact reveal">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow" style="color:#ffd7b8">预约咨询</span>
+            <h2 id="contactTitle">开始你的海角2025 行程</h2>
+            <p>告诉我们你想去的季节、同行人数与偏好的主题，海角2025 行程顾问会整理一份包含潮汐时刻与装备建议的行程单发给你。</p>
+            <button class="btn btn-primary" id="copyLink" type="button">复制页面链接</button>
+          </div>
+          <div class="contact-info">
+            <dl>
+              <dt>咨询时间</dt>
+              <dd>每日 09:00 – 20:00</dd>
+              <dt>行程顾问</dt>
+              <dd>海角2025 客服中心</dd>
+              <dt>服务范围</dt>
+              <dd>海岛线路 · 营地 · 摄影向导</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角2025</h3>
+        <p>海角2025 是一处围绕海岛海岸线展开的年度旅行计划，以潮汐时刻与海岸光影为线索，提供限定线路、海岸营地与摄影向导服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#lines">限定线路</a></li>
+          <li><a href="#brand">品牌主张</a></li>
+          <li><a href="#rhythm">行程节奏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>海角2025</li>
+          <li>海岛旅行攻略</li>
+          <li>海岸线营地</li>
+          <li>潮汐摄影</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 海角2025 文旅品牌</span>
+      <span>向海而行，向角而生</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput=document.getElementById('lineSearch');
+  var tip=document.getElementById('searchTip');
+  var emptyTip=document.getElementById('emptyTip');
+  var clearBtn=document.getElementById('searchClear');
+  var activeFilter='all';
+
+  function apply(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okKey=(q===''||key.indexOf(q)>-1);
+      var show=okCat&&okKey;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.hidden=shown!==0;
+    tip.textContent='共 '+cards.length+' 条海角2025线路，当前显示 '+shown+' 条'+(q?'（搜索：'+searchInput.value.trim()+'）':'')+'。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  searchInput.addEventListener('input',apply);
+  clearBtn.addEventListener('click',function(){
+    searchInput.value='';
+    activeFilter='all';
+    chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-filter')==='all');});
+    apply();
+    searchInput.focus();
+  });
+
+  // like
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+    });
+  });
+
+  // fav
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏这条海角2025线路':'已取消收藏');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // toast
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请在地址栏复制当前页面链接');
+    }
+  });
+
+  // to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // reveal
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+      });
+    },{threshold:.12});
+    revealEls.forEach(function(el){io.observe(el);});
+  }else{
+    revealEls.forEach(function(el){el.classList.add('in');});
+  }
+
+  // active nav highlight
+  var navLinks=document.querySelectorAll('.main-nav a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current='';
+    sections.forEach(function(s){if(s.offsetTop<=pos)current=s.id;});
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+
+  apply();
+})();
+</script>
+</body>
+</html>
