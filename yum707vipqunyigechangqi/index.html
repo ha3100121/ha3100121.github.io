@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yum707vip群_yum707vip群入口_群组交流指南</title>
+<meta name="description" content="yum707vip群品牌官方页面，汇集群入口说明、核心玩法、成员守则与常见问题解答，帮助新成员快速了解并加入yum707vip群交流。">
+<meta name="keywords" content="yum707vip群,yum707vip群入口,群组交流">
+<link rel="canonical" href="https://yum707vip.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="yum707vip群_群入口与成员交流指南">
+<meta property="og:description" content="了解yum707vip群的入群方式、交流规范与常见问题，加入稳定活跃的群组社区。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#00b8a9;
+  --brand-dark:#2a1a86;
+  --ink:#1c1e2b;
+  --ink-2:#4a4e63;
+  --line:#e4e6f1;
+  --bg:#f7f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(42,26,134,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--brand-2);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{
+  width:min(1180px,92vw);
+  margin:0 auto;
+}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--brand-dark);
+}
+.logo span{color:var(--brand-2);}
+.nav-toggle{
+  display:none;
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink);
+  border-radius:10px;
+  padding:.45rem .8rem;
+  font-size:.95rem;
+  cursor:pointer;
+}
+.nav-list{
+  display:flex;
+  align-items:center;
+  gap:.35rem;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.nav-list a{
+  display:block;
+  padding:.45rem .85rem;
+  border-radius:999px;
+  color:var(--ink-2);
+  font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,
+.nav-list a:focus-visible{
+  background:#eeeaff;
+  color:var(--brand-dark);
+}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(91,61,245,.16),transparent 60%),
+    radial-gradient(700px 360px at 92% 12%,rgba(0,184,169,.18),transparent 62%),
+    linear-gradient(180deg,#fbfbff,#f2f2fb);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2.5rem;
+  align-items:center;
+}
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  font-size:.85rem;
+  font-weight:600;
+  color:var(--brand-dark);
+  background:#e9e5ff;
+  border:1px solid #d6cfff;
+  padding:.3rem .85rem;
+  border-radius:999px;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);
+  line-height:1.25;
+  margin:0 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{
+  font-style:normal;
+  color:var(--brand);
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.12rem);
+  color:var(--ink-2);
+  margin:0 0 1.6rem;
+  max-width:46ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.5rem;
+  padding:.8rem 1.5rem;
+  border-radius:999px;
+  font-weight:700;
+  font-size:.98rem;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;
+  box-shadow:0 12px 26px rgba(91,61,245,.28);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(91,61,245,.34);}
+.btn-ghost{
+  background:#fff;
+  color:var(--brand-dark);
+  border-color:#d8d3ff;
+}
+.btn-ghost:hover{background:#f2efff;transform:translateY(-2px);}
+.hero-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:calc(var(--radius) + 6px);
+  box-shadow:var(--shadow);
+  padding:1.35rem;
+}
+.hero-card img{border-radius:var(--radius);}
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:.6rem;
+  margin-top:1rem;
+  text-align:center;
+}
+.hero-stats div{
+  background:#f7f6ff;
+  border-radius:12px;
+  padding:.7rem .3rem;
+}
+.hero-stats strong{
+  display:block;
+  font-size:1.15rem;
+  color:var(--brand-dark);
+}
+.hero-stats span{font-size:.78rem;color:var(--ink-2);}
+/* ---------- sections ---------- */
+section{padding:clamp(2.8rem,6vw,4.5rem) 0;}
+.section-head{
+  max-width:720px;
+  margin-bottom:2rem;
+}
+.section-head .eyebrow{
+  font-size:.82rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--brand-2);
+  font-weight:800;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.1vw,2.1rem);
+  margin:.45rem 0 .55rem;
+  line-height:1.3;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+  gap:1.1rem;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.3rem;
+  box-shadow:0 4px 16px rgba(42,26,134,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{
+  transform:translateY(-4px);
+  border-color:#cfc9ff;
+  box-shadow:0 14px 30px rgba(42,26,134,.11);
+}
+.card h3{
+  font-size:1.06rem;
+  margin:.55rem 0 .45rem;
+}
+.card p{font-size:.94rem;color:var(--ink-2);margin:0;}
+.icon-dot{
+  width:38px;height:38px;
+  border-radius:12px;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,#ece9ff,#dcfff9);
+  color:var(--brand-dark);
+  font-weight:800;
+  font-size:.95rem;
+}
+/* ---------- guide / steps ---------- */
+.guide{
+  background:linear-gradient(180deg,#ffffff,#f6f5ff);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:1.1rem;
+}
+.step{
+  background:#fff;
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  padding:1.25rem;
+  position:relative;
+}
+.step .num{
+  display:inline-block;
+  font-size:.8rem;
+  font-weight:800;
+  color:#fff;
+  background:var(--brand);
+  border-radius:8px;
+  padding:.15rem .55rem;
+  margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem;margin:0 0 .4rem;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+/* ---------- filter ---------- */
+.toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.7rem;
+  align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 240px;
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.55rem 1rem;
+}
+.search-box input{
+  border:0;
+  outline:0;
+  width:100%;
+  font-size:.95rem;
+  background:transparent;
+  color:var(--ink);
+  font-family:inherit;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink-2);
+  border-radius:999px;
+  padding:.4rem .95rem;
+  font-size:.86rem;
+  cursor:pointer;
+  transition:all .18s;
+  font-family:inherit;
+}
+.tag:hover{background:#f2efff;color:var(--brand-dark);border-color:#d8d3ff;}
+.tag.active{
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;
+  border-color:transparent;
+}
+.topic-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.1rem;
+}
+.topic{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.2rem;
+  display:flex;
+  flex-direction:column;
+  gap:.5rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.topic:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(42,26,134,.1);}
+.topic h3{font-size:1.02rem;margin:0;}
+.topic p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.topic .meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:.5rem;
+  margin-top:auto;
+  padding-top:.6rem;
+  border-top:1px dashed var(--line);
+  font-size:.8rem;
+  color:#7a7f95;
+}
+.like-btn{
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--brand-dark);
+  border-radius:999px;
+  padding:.28rem .7rem;
+  font-size:.82rem;
+  cursor:pointer;
+  font-family:inherit;
+  transition:all .18s;
+}
+.like-btn:hover{background:#f2efff;}
+.like-btn.liked{
+  background:var(--brand);
+  color:#fff;
+  border-color:var(--brand);
+}
+.empty{
+  grid-column:1/-1;
+  text-align:center;
+  color:var(--ink-2);
+  padding:2rem 1rem;
+  border:1px dashed var(--line);
+  border-radius:var(--radius);
+  background:#fff;
+}
+/* ---------- rules ---------- */
+.rules{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:2rem;
+  align-items:start;
+}
+.rule-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+.rule-list li{
+  background:#fff;
+  border:1px solid var(--line);
+  border-left:4px solid var(--brand-2);
+  border-radius:12px;
+  padding:.85rem 1rem;
+  font-size:.95rem;
+  color:var(--ink-2);
+}
+.rule-list li b{color:var(--ink);}
+.quote{
+  background:linear-gradient(135deg,#241c66,#4b2fd6);
+  color:#fff;
+  border-radius:var(--radius);
+  padding:1.6rem;
+  box-shadow:var(--shadow);
+}
+.quote h3{margin:0 0 .6rem;font-size:1.1rem;}
+.quote p{margin:0;font-size:.95rem;opacity:.92;}
+.quote .shares{
+  margin-top:1.1rem;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.6rem;
+}
+.quote .shares button{
+  border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  border-radius:999px;
+  padding:.42rem .95rem;
+  font-size:.85rem;
+  cursor:pointer;
+  font-family:inherit;
+  transition:background .18s;
+}
+.quote .shares button:hover{background:rgba(255,255,255,.26);}
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;
+  text-align:left;
+  border:0;
+  background:#fff;
+  padding:1rem 1.1rem;
+  font-size:1rem;
+  font-weight:700;
+  color:var(--ink);
+  cursor:pointer;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f7f6ff;}
+.faq-q .arrow{color:var(--brand);font-weight:800;transition:transform .2s;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .3s ease;
+  padding:0 1.1rem;
+  font-size:.94rem;
+  color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:1rem;}
+/* ---------- footer ---------- */
+.site-footer{
+  background:#1b1740;
+  color:#c9c6e6;
+  padding:2.6rem 0 1.6rem;
+  margin-top:1rem;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  gap:1.8rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p,.site-footer li{font-size:.9rem;margin:0;}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c9c6e6;transition:color .18s;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);
+  margin-top:1.8rem;
+  padding-top:1rem;
+  font-size:.82rem;
+  color:#9d99c4;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:.6rem;
+}
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;
+  left:50%;
+  bottom:26px;
+  transform:translate(-50%,20px);
+  background:#1b1740;
+  color:#fff;
+  padding:.7rem 1.2rem;
+  border-radius:999px;
+  font-size:.9rem;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .25s,transform .25s;
+  z-index:120;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;
+  right:20px;
+  bottom:22px;
+  width:46px;height:46px;
+  border-radius:50%;
+  border:0;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;
+  font-size:1.1rem;
+  cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,61,245,.35);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .25s,transform .25s;
+  z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-card{order:-1;}
+  .rules{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;
+    left:0;right:0;
+    top:100%;
+    background:#fff;
+    border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(42,26,134,.1);
+    display:none;
+  }
+  .nav.open{display:block;}
+  .nav-list{
+    flex-direction:column;
+    align-items:stretch;
+    padding:.5rem .9rem 1rem;
+    gap:.15rem;
+  }
+  .nav-list a{padding:.7rem .9rem;border-radius:10px;}
+  .hero{padding-top:2.2rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">yum707vip<span>群</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">群组介绍</a></li>
+        <li><a href="#features">核心特色</a></li>
+        <li><a href="#join">入群指引</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#rules">成员守则</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">● 稳定运营 · 成员互助 · 每日交流</span>
+        <h1 id="hero-title">yum707vip群：一个<em>长期活跃</em>的交流社群</h1>
+        <p class="lead">yum707vip群面向关注圈层动态、希望结识同好并获取一手信息的成员。我们以清晰的分组、友好的氛围与完善的守则，让新朋友在几分钟内完成了解与加入，也方便老成员持续参与话题讨论。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">查看入群指引</a>
+          <a class="btn btn-ghost" href="#faq">了解常见问题</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/yum707vip-group/720/460" alt="yum707vip群成员在社群中围绕话题交流的场景" loading="eager" width="720" height="460">
+        <div class="hero-stats">
+          <div><strong>7×24</strong><span>值守答疑</span></div>
+          <div><strong>12</strong><span>细分话题组</span></div>
+          <div><strong>48h</strong><span>平均响应</span></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="intro-title">关于 yum707vip群</h2>
+        <p>yum707vip群不是一次性的热闹，而是由一群愿意长期维护的成员共同经营的空间。群内按兴趣与需求划分小组，信息、经验与资源在组内自然流动。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">01</div>
+          <h3>清晰的分组结构</h3>
+          <p>新成员可根据兴趣标签进入对应小组，避免信息混杂。每个小组有独立的话题节奏，成员能更快找到与自己相关的内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">02</div>
+          <h3>持续的日常表达</h3>
+          <p>每天都有成员分享观察、提问与经验总结，讨论不依赖单一话题。长期参与的人，往往能积累一套属于自己的信息判断方法。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">03</div>
+          <h3>透明的成员规范</h3>
+          <p>群内守则公开可查，违规处理标准一致。透明规则让新人安心发言，也让讨论保持在理性、友善的边界内。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">04</div>
+          <h3>及时的权益说明</h3>
+          <p>涉及预约、兑换、活动与权益的说明，统一在群公告与官方页面同步更新，成员无需在零散消息中反复辨认最新规则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2 id="features-title">yum707vip群的核心特色</h2>
+        <p>我们更看重长期的交流质量，因此在功能设计与氛围维护上做了取舍。以下四点，是成员反馈中最常被提到的价值。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>信息集中，减少干扰</h3>
+          <p>公告、指引、常见问题集中呈现，讨论不刷屏。成员在需要查找具体内容时，可以沿着固定路径快速定位，而不是在冗长记录中翻找。</p>
+        </article>
+        <article class="card">
+          <h3>经验沉淀可复用</h3>
+          <p>群内鼓励把有效做法整理成简短条目。新人在遇到相似问题时，可以直接参考已有结论，减少重复询问带来的时间消耗。</p>
+        </article>
+        <article class="card">
+          <h3>互助氛围稳定</h3>
+          <p>成员之间以解决问题为先，不鼓励攀比与无意义争论。一个稳定的氛围，比短期的热闹更能留住真正愿意参与的人。</p>
+        </article>
+        <article class="card">
+          <h3>活动节奏可预期</h3>
+          <p>主题活动按周期发布，提前预告。成员可以据此安排自己的参与时间，也不会被突如其来的密集消息打乱节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN GUIDE -->
+  <section id="join" class="guide" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Join</span>
+        <h2 id="join-title">四步完成 yum707vip群 入群准备</h2>
+        <p>为了减少沟通成本，我们建议在申请前先完成以下准备。流程并不复杂，但每一步都会影响你后续的体验。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="num">STEP 1</span>
+          <h3>确认兴趣方向</h3>
+          <p>想清楚自己希望在群内获得什么：信息获取、经验交流还是同好结识。方向明确后，分组选择会更准确。</p>
+        </article>
+        <article class="step">
+          <span class="num">STEP 2</span>
+          <h3>阅读成员守则</h3>
+          <p>提前了解发言规范与审核机制，能避免进群后因不熟悉规则而产生误解。守则内容在页面下方可完整查看。</p>
+        </article>
+        <article class="step">
+          <span class="num">STEP 3</span>
+          <h3>提交入群申请</h3>
+          <p>按官方指引填写简单的申请信息。审核以匹配度为主要依据，信息清晰、目的明确的申请通常会更快通过。</p>
+        </article>
+        <article class="step">
+          <span class="num">STEP 4</span>
+          <h3>完成自我介绍</h3>
+          <p>进群后的一句简短自我介绍，是新成员融入的开始。告诉大家好你的关注点，更容易获得针对性的回应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS with filter -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Topics</span>
+        <h2 id="topics-title">群内热门话题</h2>
+        <p>下面这些话题由成员近期持续讨论。你可以按标签筛选，或直接输入关键词查找感兴趣的方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="topicSearch" placeholder="搜索话题关键词，如：预约、礼仪、经验…" aria-label="搜索群内话题">
+        </label>
+        <div class="tags" id="topicTags" role="group" aria-label="话题标签筛选">
+          <button class="tag active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="互动" type="button">互动</button>
+          <button class="tag" data-tag="礼仪" type="button">礼仪</button>
+          <button class="tag" data-tag="经验" type="button">经验</button>
+          <button class="tag" data-tag="活动" type="button">活动</button>
+        </div>
+      </div>
+
+      <div class="topic-list" id="topicList">
+        <article class="topic" data-tag="互动" data-title="新成员破冰技巧">
+          <h3>新成员破冰技巧</h3>
+          <p>刚进群不知道说什么？成员总结了三句式自我介绍法：说明关注点、提出一个小问题、表达参与意愿，通常能迅速获得回应。</p>
+          <div class="meta"><span>互动 · 3 天前更新</span>
+            <button class="like-btn" type="button" data-likes="128" aria-pressed="false">👍 128</button>
+          </div>
+        </article>
+        <article class="topic" data-tag="礼仪" data-title="群内发言礼仪要点">
+          <h3>群内发言礼仪要点</h3>
+          <p>不刷屏、不带节奏、引用前先看清上下文。这些看似简单的习惯，决定了讨论是否能让更多人愿意开口。</p>
+          <div class="meta"><span>礼仪 · 1 周前更新</span>
+            <button class="like-btn" type="button" data-likes="96" aria-pressed="false">👍 96</button>
+          </div>
+        </article>
+        <article class="topic" data-tag="经验" data-title="信息筛选的实用方法">
+          <h3>信息筛选的实用方法</h3>
+          <p>面对大量消息，先看来源、再看时间、最后看是否可验证。成员分享的这套顺序，能显著降低误判概率。</p>
+          <div class="meta"><span>经验 · 5 天前更新</span>
+            <button class="like-btn" type="button" data-likes="174" aria-pressed="false">👍 174</button>
+          </div>
+        </article>
+        <article class="topic" data-tag="活动" data-title="月度主题交流安排">
+          <h3>月度主题交流安排</h3>
+          <p>每月会设定一个主题，成员自由选择参与深度。主题不做强制要求，只提供讨论的起点与索引。</p>
+          <div class="meta"><span>活动 · 2 周前更新</span>
+            <button class="like-btn" type="button" data-likes="83" aria-pressed="false">👍 83</button>
+          </div>
+        </article>
+        <article class="topic" data-tag="经验" data-title="如何避免无效提问">
+          <h3>如何避免无效提问</h3>
+          <p>把背景、尝试过程与具体卡点一起说明，比一句“怎么办”更容易得到有效回答。这也是群内被反复强调的沟通习惯。</p>
+          <div class="meta"><span>经验 · 4 天前更新</span>
+            <button class="like-btn" type="button" data-likes="141" aria-pressed="false">👍 141</button>
+          </div>
+        </article>
+        <article class="topic" data-tag="互动" data-title="小组成员互荐机制">
+          <h3>小组成员互荐机制</h3>
+          <p>成员可以推荐值得关注的话题方向或伙伴进入相应小组。推荐需要说明理由，帮助审核方判断匹配度。</p>
+          <div class="meta"><span>互动 · 6 天前更新</span>
+            <button class="like-btn" type="button" data-likes="59" aria-pressed="false">👍 59</button>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的话题，试试更换关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" aria-labelledby="rules-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Rules</span>
+        <h2 id="rules-title">成员守则与交流共识</h2>
+        <p>守则是 yum707vip群 保持长期活力的基础。它不针对任何人，只服务于让讨论更顺畅这一个目标。</p>
+      </div>
+      <div class="rules">
+        <ul class="rule-list">
+          <li><b>尊重为先：</b>对不同观点保持克制，不以人身攻击代替讨论。分歧可以存在，表达方式需要体面。</li>
+          <li><b>信息准确：</b>转发内容前先确认来源与时间，避免过期信息在群内反复传播。</li>
+          <li><b>不刷屏不诱导：</b>重复发送相同内容或刻意引导他人行为，都属于需要避免的做法。</li>
+          <li><b>保护隐私：</b>未经同意不公开他人信息，也不将群内讨论内容随意外传。</li>
+          <li><b>配合审核：</b>管理员依据统一标准处理违规内容，成员可提出异议，但需以事实为依据。</li>
+        </ul>
+        <aside class="quote">
+          <h3>把分享变得更简单</h3>
+          <p>如果你觉得这份 yum707vip群 指引对身边的朋友有帮助，可以复制页面链接或直接分享给他们。一个清晰的入口，往往比反复解释更省时间。</p>
+          <div class="shares">
+            <button type="button" id="copyLink">复制页面链接</button>
+            <button type="button" id="shareTip">分享给朋友</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于 yum707vip群 的常见问题</h2>
+        <p>以下问题来自成员的真实提问，整理后统一作答，方便新朋友快速查阅。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加入 yum707vip群 需要满足什么条件？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>没有复杂的门槛。只要能遵守群内守则、有明确的关注方向，并愿意进行基本交流即可。审核更看重你是否属于匹配的人群，而不是数量门槛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">申请后多久能收到结果？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常会在一到两个工作日内完成查看。若遇高峰时段可能略有延后，建议提交后耐心等待，避免重复申请造成信息混淆。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">群内可以自由发言吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以自由表达观点，但需要遵守发言礼仪与守则。我们鼓励建设性讨论，不鼓励刷屏、争吵或传播未经核实的信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果遇到违规内容怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可第一时间向管理员反馈，并附上简要说明。管理员会依据统一标准核查处理，同时保护反馈者的隐私，避免二次困扰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长期不参与会被移出吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们理解成员有各自的节奏。只要不长期违反守则，偶尔潜水并不影响成员身份。社群的价值在于让愿意参与的人随时可以回来。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>yum707vip群</h4>
+        <p>一个以理性交流与长期维护为目标的成员社群。页面内容持续更新，用于说明 yum707vip群 的入群准备、交流规范与常见疑问。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">群组介绍</a></li>
+          <li><a href="#join">入群指引</a></li>
+          <li><a href="#rules">成员守则</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门方向</h4>
+        <ul>
+          <li><a href="#topics">话题筛选</a></li>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#rules">入群礼仪</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 yum707vip群 · 品牌官方页面</span>
+      <span>本页面信息仅供参考，以群内公告为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "yum707vip群",
+  "alternateName": "yum707vip群官方页面",
+  "url": "https://yum707vip.example.com/",
+  "description": "yum707vip群品牌官方页面，介绍群组特色、入群指引、成员守则与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "yum707vip群",
+    "url": "https://yum707vip.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 话题搜索与标签筛选 */
+  var searchInput = document.getElementById('topicSearch');
+  var tags = document.querySelectorAll('#topicTags .tag');
+  var topicItems = document.querySelectorAll('#topicList .topic');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function filterTopics(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    topicItems.forEach(function(item){
+      var tag = item.getAttribute('data-tag') || '';
+      var text = (item.getAttribute('data-title') + ' ' + item.innerText).toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = (kw === '') || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', filterTopics);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      filterTopics();
+    });
+  });
+
+  /* 点赞数字变化 + 状态 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + num;
+      if(liked) showToast('已为这个话题点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可粘贴分享'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('可复制页面链接，发送给想加入 yum707vip群 的朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
